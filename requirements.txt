@@ -1,0 +1,7 @@
+llama-index==0.13.3
+llama-index-utils-workflow==0.4.0
+llama-index-llms-google-genai==0.3.0
+llama-index-tools-google==0.6.0
+google-generativeai==1.32.0
+python-dotenv
+faiss-cpu
